@@ -1,0 +1,8 @@
+{
+  "name": "DingoLuaScripting",
+  "references": [
+    "MoonSharp.Interpreter"
+  ],
+  "includePlatforms": [],
+  "autoReferenced": true
+}
